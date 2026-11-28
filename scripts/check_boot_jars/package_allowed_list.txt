@@ -219,3 +219,10 @@ com\.google\.wear\..*
 # Packages used for display offload in Wear OS
 vendor\.google_clockwork\.displayoffload3
 vendor\.google_clockwork\.displayoffload3\..*
+
+###################################################
+# Neoteric framework extension packages
+org\.neoteric
+org\.neoteric\..*
+vendor\.lineage
+vendor\.lineage\..*
